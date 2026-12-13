@@ -33,7 +33,7 @@
     "graphile-worker": "^0.18.0",
     "htmlparser2": "^10.1.0",
     "ipaddr.js": "^2.5.0",
-    "node-pg-migrate": "^9.0.0",
+    "node-pg-migrate": "^9.0.1",
     "pg": "^8.23.1",
     "pino": "^10.4.0",
     "playwright": "^1.63.0",
